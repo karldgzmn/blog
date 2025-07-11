@@ -1,0 +1,25 @@
+<div id="<%= dom_id friend %>">
+
+
+  <div class="p-5 mb-4 bg-light text-dark rounded-4 border shadow">
+  <div class="container-fluid py-5">
+    <h1 class="display-5 fw-bold">
+      <%= friend.first_name %>
+      <%= friend.last_name %>
+      
+    </h1>
+    <br>
+
+    <%= friend.email %> |
+    <%= friend.phone %> |
+    <%= friend.twitter %>
+<br>
+<br>
+  <p>
+      <%= link_to "Edit", edit_friend_path(@friend), class: "btn btn-secondary" %> |
+      <%= link_to "Back", friends_path, class: "btn btn-dark" %>
+</p>
+ 
+  </div>
+</div>
+</div>
